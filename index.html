@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Cup Pool Live</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen pb-12 antialiased">
+
+    <header class="sticky top-0 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 z-50 px-4 py-3.5 shadow-xl">
+        <div class="flex items-center justify-between max-w-md mx-auto">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl">🏆</span>
+                <h1 class="text-sm font-black tracking-wider text-white uppercase">SQUAD LEADERBOARD</h1>
+            </div>
+            <span class="bg-amber-500 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider">Live Calc</span>
+        </div>
+    </header>
+
+    <main class="max-w-md mx-auto px-4 mt-4 space-y-6">
+
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-xl">
+            <div class="grid grid-cols-4 gap-2 text-center text-xs font-bold">
+                <div class="p-2 bg-slate-950 rounded-xl border border-slate-800"><div class="text-amber-400 text-sm font-black">+3</div><div class="text-[9px] text-slate-400">Win</div></div>
+                <div class="p-2 bg-slate-950 rounded-xl border border-slate-800"><div class="text-amber-400 text-sm font-black">+1</div><div class="text-[9px] text-slate-400">Draw</div></div>
+                <div class="p-2 bg-slate-950 rounded-xl border border-slate-800"><div class="text-amber-400 text-sm font-black">+1</div><div class="text-[9px] text-slate-400">Goal</div></div>
+                <div class="p-2 bg-slate-950 rounded-xl border border-slate-800"><div class="text-amber-400 text-sm font-black">+2</div><div class="text-[9px] text-slate-400">CS</div></div>
+            </div>
+        </section>
+
+        <section class="space-y-2">
+            <h2 class="text-[10px] font-black tracking-widest text-slate-500 uppercase flex items-center px-1">
+                <i class="fa-solid fa-ranking-star mr-2 text-amber-500"></i> Standings (Change points below)
+            </h2>
+            <div class="bg-slate-900 rounded-2xl border border-slate-800 divide-y divide-slate-800 overflow-hidden shadow-2xl">
+                
+                <div class="flex items-center justify-between px-4 py-3 bg-slate-800/20">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-xs font-black text-amber-400 bg-amber-400/10 w-6 h-6 rounded-full flex items-center justify-center">1</span>
+                        <div>
+                            <div class="text-xs font-bold text-white uppercase tracking-wide">Group 1 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(title contenders)</span></div>
+                            <div class="text-xs text-slate-400 mt-0.5">🇪🇸 🇲🇽 🇨🇭 🇨🇿 🇵🇾 🇨🇼</div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-black text-amber-400">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3">
+                    <div class="flex items-center space-x-3"><span class="text-xs font-bold text-slate-500 w-6 text-center">2</span>
+                        <div><div class="text-xs font-bold text-slate-200 uppercase tracking-wide">Group 2 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(free attackers)</span></div><div class="text-xs text-slate-400 mt-0.5">🇫🇷 🇧🇪 🇳🇴 🇦🇺 🇸🇪 🇭🇹</div></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-bold text-slate-200">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3">
+                    <div class="flex items-center space-x-3"><span class="text-xs font-bold text-slate-500 w-6 text-center">3</span>
+                        <div><div class="text-xs font-bold text-slate-200 uppercase tracking-wide">Group 3 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(tactical giants)</span></div><div class="text-xs text-slate-400 mt-0.5">🇦🇷 🇪🇨 🇨🇮 🇧🇦 🇮🇷 🇮🇶</div></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-bold text-slate-200">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3">
+                    <div class="flex items-center space-x-3"><span class="text-xs font-bold text-slate-500 w-6 text-center">4</span>
+                        <div><div class="text-xs font-bold text-slate-200 uppercase tracking-wide">Group 4 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(the powerhouses)</span></div><div class="text-xs text-slate-400 mt-0.5">🏴󠁧󠁢󠁥󠁮󠁧󠁿 🇹🇷 🇺🇸 🏴󠁧󠁢󠁳󠁣󠁴󠁿 🇹🇳 🇯🇴</div></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-bold text-slate-200">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3">
+                    <div class="flex items-center space-x-3"><span class="text-xs font-bold text-slate-500 w-6 text-center">5</span>
+                        <div><div class="text-xs font-bold text-slate-200 uppercase tracking-wide">Group 5 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(pure skill squad)</span></div><div class="text-xs text-slate-400 mt-0.5">🇧🇷 🇭🇷 🇯🇵 🇩🇿 🇵🇦 🇨🇻</div></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-bold text-slate-200">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3">
+                    <div class="flex items-center space-x-3"><span class="text-xs font-bold text-slate-500 w-6 text-center">6</span>
+                        <div><div class="text-xs font-bold text-slate-200 uppercase tracking-wide">Group 6 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(dark horses)</span></div><div class="text-xs text-slate-400 mt-0.5">🇵🇹 🇨🇴 🇰🇷 🇪🇬 🇶🇦 🇳🇿</div></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-bold text-slate-200">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3">
+                    <div class="flex items-center space-x-3"><span class="text-xs font-bold text-slate-500 w-6 text-center">7</span>
+                        <div><div class="text-xs font-bold text-slate-200 uppercase tracking-wide">Group 7 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(dynamic forces)</span></div><div class="text-xs text-slate-400 mt-0.5">🇳🇱 🇲🇦 🇺🇾 🇸🇦 🇿🇦 🇺🇿</div></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-bold text-slate-200">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3">
+                    <div class="flex items-center space-x-3"><span class="text-xs font-bold text-slate-500 w-6 text-center">8</span>
+                        <div><div class="text-xs font-bold text-slate-200 uppercase tracking-wide">Group 8 <span class="text-[10px] text-slate-500 font-normal lowercase ml-1">(final favorites)</span></div><div class="text-xs text-slate-400 mt-0.5">🇩🇪 🇸🇳 🇨🇦 🇦🇹 🇬🇭 🇨🇬</div></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-base font-bold text-slate-200">0</div>
+                        <div class="text-[9px] text-slate-500 font-bold uppercase tracking-tight">Pts</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-xl space-y-3">
+            <h3 class="text-xs font-bold tracking-wider text-slate-400 uppercase flex items-center">
+                <i class="fa-solid fa-calculator text-amber-500 mr-2"></i> Match Value Calculator
+            </h3>
+            
+            <div class="space-y-3 pt-1">
+                <div class="flex justify-between items-center bg-slate-950 p-2.5 rounded-xl border border-slate-800">
+                    <span class="text-xs font-bold text-slate-300">Match Result:</span>
+                    <select id="calcOutcome" onchange="runCalc()" class="bg-slate-800 text-white font-bold text-xs rounded-lg px-2 py-1.5 border border-slate-700 focus:outline-none">
+                        <option value="3">Win (+3)</option>
+                        <option value="1">Draw (+1)</option>
+                        <option value="0">Loss (+0)</option>
+                    </select>
+                </div>
+                <div class="flex justify-between items-center bg-slate-950 p-2.5 rounded-xl border border-slate-800">
+                    <span class="text-xs font-bold text-slate-300">Goals Registered:</span>
+                    <input type="number" id="calcGoals" value="0" min="0" oninput="runCalc()" class="bg-slate-800 text-white font-bold text-xs rounded-lg w-16 px-2 py-1.5 text-center border border-slate-700 focus:outline-none">
+                </div>
+                <div class="flex justify-between items-center bg-slate-950 p-2.5 rounded-xl border border-slate-800">
+                    <span class="text-xs font-bold text-slate-300">Clean Sheet Earned?</span>
+                    <select id="calcCS" onchange="runCalc()" class="bg-slate-800 text-white font-bold text-xs rounded-lg px-2 py-1.5 border border-slate-700 focus:outline-none">
+                        <option value="0">No Clean Sheet (+0)</option>
+                        <option value="2">Yes, Shutout (+2)</option>
+                    </select>
+                </div>
+                <div class="bg-slate-950 p-3 rounded-xl border border-slate-900 text-center">
+                    <div id="calcResult" class="text-xl font-black text-emerald-400">+0 Points Total</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function runCalc() {
+            let outcome = parseInt(document.getElementById('calcOutcome').value);
+            let goals = parseInt(document.getElementById('calcGoals').value) || 0;
+            let cs = parseInt(document.getElementById('calcCS').value);
+            if (goals < 0) goals = 0;
+            document.getElementById('calcResult').innerText = `+${outcome + goals + cs} Points Total`;
+        }
+        window.onload = runCalc;
+    </script>
+</body>
+</html>
